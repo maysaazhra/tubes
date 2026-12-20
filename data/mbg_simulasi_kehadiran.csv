@@ -1,0 +1,481 @@
+tanggal,hari,id_sekolah,nama_sekolah,jenjang,status_kalender,jumlah_siswa_terdaftar,kehadiran_aktual,tingkat_kehadiran_pct,porsi_aktual_dibutuhkan
+2026-01-05,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,400,95.24,400
+2026-01-05,Senin,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,355,93.42,355
+2026-01-05,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,722,95.0,722
+2026-01-05,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,610,95.31,610
+2026-01-05,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,802,90.11,802
+2026-01-05,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,737,90.99,737
+2026-01-06,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,401,95.48,401
+2026-01-06,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,360,94.74,360
+2026-01-06,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,718,94.47,718
+2026-01-06,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,597,93.28,597
+2026-01-06,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,841,94.49,841
+2026-01-06,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,765,94.44,765
+2026-01-07,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,400,95.24,400
+2026-01-07,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,367,96.58,367
+2026-01-07,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,722,95.0,722
+2026-01-07,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,596,93.12,596
+2026-01-07,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,833,93.6,833
+2026-01-07,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,743,91.73,743
+2026-01-08,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,402,95.71,402
+2026-01-08,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,359,94.47,359
+2026-01-08,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,710,93.42,710
+2026-01-08,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,594,92.81,594
+2026-01-08,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,838,94.16,838
+2026-01-08,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,747,92.22,747
+2026-01-09,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,383,91.19,383
+2026-01-09,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,347,91.32,347
+2026-01-09,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,697,91.71,697
+2026-01-09,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,586,91.56,586
+2026-01-09,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,804,90.34,804
+2026-01-09,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,732,90.37,732
+2026-01-12,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,411,97.86,411
+2026-01-12,Senin,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,358,94.21,358
+2026-01-12,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,709,93.29,709
+2026-01-12,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,594,92.81,594
+2026-01-12,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,834,93.71,834
+2026-01-12,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,764,94.32,764
+2026-01-13,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,400,95.24,400
+2026-01-13,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,358,94.21,358
+2026-01-13,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,709,93.29,709
+2026-01-13,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,611,95.47,611
+2026-01-13,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,840,94.38,840
+2026-01-13,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,762,94.07,762
+2026-01-14,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,396,94.29,396
+2026-01-14,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,363,95.53,363
+2026-01-14,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,718,94.47,718
+2026-01-14,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,605,94.53,605
+2026-01-14,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,839,94.27,839
+2026-01-14,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,757,93.46,757
+2026-01-15,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,401,95.48,401
+2026-01-15,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,359,94.47,359
+2026-01-15,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,715,94.08,715
+2026-01-15,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,605,94.53,605
+2026-01-15,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,805,90.45,805
+2026-01-15,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,746,92.1,746
+2026-01-16,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,383,91.19,383
+2026-01-16,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,345,90.79,345
+2026-01-16,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,689,90.66,689
+2026-01-16,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,596,93.12,596
+2026-01-16,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,788,88.54,788
+2026-01-16,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,738,91.11,738
+2026-01-19,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,388,92.38,388
+2026-01-19,Senin,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,358,94.21,358
+2026-01-19,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,716,94.21,716
+2026-01-19,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,607,94.84,607
+2026-01-19,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,835,93.82,835
+2026-01-19,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,761,93.95,761
+2026-01-20,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,398,94.76,398
+2026-01-20,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,360,94.74,360
+2026-01-20,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,727,95.66,727
+2026-01-20,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,603,94.22,603
+2026-01-20,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,814,91.46,814
+2026-01-20,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,743,91.73,743
+2026-01-21,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Acara Sekolah,420,373,88.81,373
+2026-01-21,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Acara Sekolah,380,345,90.79,345
+2026-01-21,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Acara Sekolah,760,680,89.47,680
+2026-01-21,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Acara Sekolah,640,578,90.31,578
+2026-01-21,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Acara Sekolah,890,779,87.53,779
+2026-01-21,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Acara Sekolah,810,715,88.27,715
+2026-01-22,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,401,95.48,401
+2026-01-22,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,357,93.95,357
+2026-01-22,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,717,94.34,717
+2026-01-22,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,594,92.81,594
+2026-01-22,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,819,92.02,819
+2026-01-22,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,745,91.98,745
+2026-01-23,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,379,90.24,379
+2026-01-23,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,351,92.37,351
+2026-01-23,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,687,90.39,687
+2026-01-23,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,583,91.09,583
+2026-01-23,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,805,90.45,805
+2026-01-23,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,732,90.37,732
+2026-01-26,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,402,95.71,402
+2026-01-26,Senin,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,360,94.74,360
+2026-01-26,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,710,93.42,710
+2026-01-26,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,601,93.91,601
+2026-01-26,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,805,90.45,805
+2026-01-26,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,735,90.74,735
+2026-01-27,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,392,93.33,392
+2026-01-27,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,357,93.95,357
+2026-01-27,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,722,95.0,722
+2026-01-27,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,597,93.28,597
+2026-01-27,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,826,92.81,826
+2026-01-27,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,770,95.06,770
+2026-01-28,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,397,94.52,397
+2026-01-28,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,365,96.05,365
+2026-01-28,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,707,93.03,707
+2026-01-28,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,602,94.06,602
+2026-01-28,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,817,91.8,817
+2026-01-28,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,750,92.59,750
+2026-01-29,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,402,95.71,402
+2026-01-29,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,350,92.11,350
+2026-01-29,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,717,94.34,717
+2026-01-29,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,602,94.06,602
+2026-01-29,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,816,91.69,816
+2026-01-29,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,733,90.49,733
+2026-01-30,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Pra-Libur / Hari Kejepit,420,348,82.86,348
+2026-01-30,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Pra-Libur / Hari Kejepit,380,312,82.11,312
+2026-01-30,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Pra-Libur / Hari Kejepit,760,626,82.37,626
+2026-01-30,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Pra-Libur / Hari Kejepit,640,525,82.03,525
+2026-01-30,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Pra-Libur / Hari Kejepit,890,739,83.03,739
+2026-01-30,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Pra-Libur / Hari Kejepit,810,652,80.49,652
+2026-02-02,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,392,93.33,392
+2026-02-02,Senin,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,361,95.0,361
+2026-02-02,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,717,94.34,717
+2026-02-02,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,614,95.94,614
+2026-02-02,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,836,93.93,836
+2026-02-02,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,756,93.33,756
+2026-02-03,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,409,97.38,409
+2026-02-03,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,356,93.68,356
+2026-02-03,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,711,93.55,711
+2026-02-03,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,596,93.12,596
+2026-02-03,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,826,92.81,826
+2026-02-03,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,740,91.36,740
+2026-02-04,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,403,95.95,403
+2026-02-04,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,360,94.74,360
+2026-02-04,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,701,92.24,701
+2026-02-04,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,594,92.81,594
+2026-02-04,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,832,93.48,832
+2026-02-04,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,764,94.32,764
+2026-02-05,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,409,97.38,409
+2026-02-05,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,374,98.42,374
+2026-02-05,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,717,94.34,717
+2026-02-05,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,591,92.34,591
+2026-02-05,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,797,89.55,797
+2026-02-05,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,752,92.84,752
+2026-02-06,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,381,90.71,381
+2026-02-06,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,347,91.32,347
+2026-02-06,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,685,90.13,685
+2026-02-06,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,581,90.78,581
+2026-02-06,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,813,91.35,813
+2026-02-06,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,729,90.0,729
+2026-02-09,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Musim Ujian,420,406,96.67,406
+2026-02-09,Senin,SCH-02,SDN 2 Bancarkembar,SD,Musim Ujian,380,362,95.26,362
+2026-02-09,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Musim Ujian,760,712,93.68,712
+2026-02-09,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Musim Ujian,640,610,95.31,610
+2026-02-09,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Musim Ujian,890,843,94.72,843
+2026-02-09,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Musim Ujian,810,788,97.28,788
+2026-02-10,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Musim Ujian,420,409,97.38,409
+2026-02-10,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Musim Ujian,380,374,98.42,374
+2026-02-10,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Musim Ujian,760,728,95.79,728
+2026-02-10,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Musim Ujian,640,607,94.84,607
+2026-02-10,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Musim Ujian,890,836,93.93,836
+2026-02-10,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Musim Ujian,810,764,94.32,764
+2026-02-11,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Musim Ujian,420,414,98.57,414
+2026-02-11,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Musim Ujian,380,365,96.05,365
+2026-02-11,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Musim Ujian,760,741,97.5,741
+2026-02-11,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Musim Ujian,640,608,95.0,608
+2026-02-11,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Musim Ujian,890,858,96.4,858
+2026-02-11,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Musim Ujian,810,775,95.68,775
+2026-02-12,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Musim Ujian,420,404,96.19,404
+2026-02-12,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Musim Ujian,380,366,96.32,366
+2026-02-12,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Musim Ujian,760,720,94.74,720
+2026-02-12,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Musim Ujian,640,616,96.25,616
+2026-02-12,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Musim Ujian,890,835,93.82,835
+2026-02-12,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Musim Ujian,810,752,92.84,752
+2026-02-13,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Musim Ujian,420,386,91.9,386
+2026-02-13,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Musim Ujian,380,357,93.95,357
+2026-02-13,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Musim Ujian,760,724,95.26,724
+2026-02-13,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Musim Ujian,640,597,93.28,597
+2026-02-13,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Musim Ujian,890,816,91.69,816
+2026-02-13,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Musim Ujian,810,747,92.22,747
+2026-02-16,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,406,96.67,406
+2026-02-16,Senin,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,361,95.0,361
+2026-02-16,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,710,93.42,710
+2026-02-16,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,612,95.62,612
+2026-02-16,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,831,93.37,831
+2026-02-16,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,769,94.94,769
+2026-02-17,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,401,95.48,401
+2026-02-17,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,356,93.68,356
+2026-02-17,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,704,92.63,704
+2026-02-17,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,620,96.88,620
+2026-02-17,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,852,95.73,852
+2026-02-17,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,754,93.09,754
+2026-02-18,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,397,94.52,397
+2026-02-18,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,369,97.11,369
+2026-02-18,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,705,92.76,705
+2026-02-18,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,596,93.12,596
+2026-02-18,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,837,94.04,837
+2026-02-18,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,750,92.59,750
+2026-02-19,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,397,94.52,397
+2026-02-19,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,358,94.21,358
+2026-02-19,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,716,94.21,716
+2026-02-19,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,612,95.62,612
+2026-02-19,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,824,92.58,824
+2026-02-19,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,757,93.46,757
+2026-02-20,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,374,89.05,374
+2026-02-20,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,349,91.84,349
+2026-02-20,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,683,89.87,683
+2026-02-20,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,571,89.22,571
+2026-02-20,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,788,88.54,788
+2026-02-20,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,724,89.38,724
+2026-02-23,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,404,96.19,404
+2026-02-23,Senin,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,353,92.89,353
+2026-02-23,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,715,94.08,715
+2026-02-23,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,597,93.28,597
+2026-02-23,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,822,92.36,822
+2026-02-23,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,763,94.2,763
+2026-02-24,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,403,95.95,403
+2026-02-24,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,369,97.11,369
+2026-02-24,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,717,94.34,717
+2026-02-24,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,599,93.59,599
+2026-02-24,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,828,93.03,828
+2026-02-24,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,758,93.58,758
+2026-02-25,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,400,95.24,400
+2026-02-25,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,356,93.68,356
+2026-02-25,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,718,94.47,718
+2026-02-25,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,606,94.69,606
+2026-02-25,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,860,96.63,860
+2026-02-25,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,775,95.68,775
+2026-02-26,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,392,93.33,392
+2026-02-26,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,358,94.21,358
+2026-02-26,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,697,91.71,697
+2026-02-26,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,594,92.81,594
+2026-02-26,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,827,92.92,827
+2026-02-26,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,763,94.2,763
+2026-02-27,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,381,90.71,381
+2026-02-27,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,345,90.79,345
+2026-02-27,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,669,88.03,669
+2026-02-27,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,581,90.78,581
+2026-02-27,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,786,88.31,786
+2026-02-27,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,721,89.01,721
+2026-03-02,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,393,93.57,393
+2026-03-02,Senin,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,360,94.74,360
+2026-03-02,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,696,91.58,696
+2026-03-02,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,588,91.88,588
+2026-03-02,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,852,95.73,852
+2026-03-02,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,737,90.99,737
+2026-03-03,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,394,93.81,394
+2026-03-03,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,372,97.89,372
+2026-03-03,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,749,98.55,749
+2026-03-03,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,594,92.81,594
+2026-03-03,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,826,92.81,826
+2026-03-03,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,760,93.83,760
+2026-03-04,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,410,97.62,410
+2026-03-04,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,356,93.68,356
+2026-03-04,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,714,93.95,714
+2026-03-04,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,610,95.31,610
+2026-03-04,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,834,93.71,834
+2026-03-04,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,750,92.59,750
+2026-03-05,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,396,94.29,396
+2026-03-05,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,352,92.63,352
+2026-03-05,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,710,93.42,710
+2026-03-05,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,597,93.28,597
+2026-03-05,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,826,92.81,826
+2026-03-05,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,743,91.73,743
+2026-03-06,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Pra-Libur / Hari Kejepit,420,351,83.57,351
+2026-03-06,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Pra-Libur / Hari Kejepit,380,320,84.21,320
+2026-03-06,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Pra-Libur / Hari Kejepit,760,625,82.24,625
+2026-03-06,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Pra-Libur / Hari Kejepit,640,528,82.5,528
+2026-03-06,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Pra-Libur / Hari Kejepit,890,720,80.9,720
+2026-03-06,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Pra-Libur / Hari Kejepit,810,654,80.74,654
+2026-03-09,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,394,93.81,394
+2026-03-09,Senin,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,362,95.26,362
+2026-03-09,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,713,93.82,713
+2026-03-09,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,620,96.88,620
+2026-03-09,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,846,95.06,846
+2026-03-09,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,756,93.33,756
+2026-03-10,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,396,94.29,396
+2026-03-10,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,356,93.68,356
+2026-03-10,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,731,96.18,731
+2026-03-10,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,607,94.84,607
+2026-03-10,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,836,93.93,836
+2026-03-10,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,736,90.86,736
+2026-03-11,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,405,96.43,405
+2026-03-11,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,364,95.79,364
+2026-03-11,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,705,92.76,705
+2026-03-11,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,599,93.59,599
+2026-03-11,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,832,93.48,832
+2026-03-11,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,755,93.21,755
+2026-03-12,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,395,94.05,395
+2026-03-12,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,359,94.47,359
+2026-03-12,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,709,93.29,709
+2026-03-12,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,601,93.91,601
+2026-03-12,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,842,94.61,842
+2026-03-12,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,720,88.89,720
+2026-03-13,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,384,91.43,384
+2026-03-13,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,350,92.11,350
+2026-03-13,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,695,91.45,695
+2026-03-13,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,579,90.47,579
+2026-03-13,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,777,87.3,777
+2026-03-13,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,731,90.25,731
+2026-03-16,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,408,97.14,408
+2026-03-16,Senin,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,352,92.63,352
+2026-03-16,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,724,95.26,724
+2026-03-16,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,599,93.59,599
+2026-03-16,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,825,92.7,825
+2026-03-16,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,740,91.36,740
+2026-03-17,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,398,94.76,398
+2026-03-17,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,369,97.11,369
+2026-03-17,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,724,95.26,724
+2026-03-17,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,620,96.88,620
+2026-03-17,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,845,94.94,845
+2026-03-17,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,761,93.95,761
+2026-03-18,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,410,97.62,410
+2026-03-18,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,364,95.79,364
+2026-03-18,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,725,95.39,725
+2026-03-18,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,601,93.91,601
+2026-03-18,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,829,93.15,829
+2026-03-18,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,746,92.1,746
+2026-03-19,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,403,95.95,403
+2026-03-19,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,353,92.89,353
+2026-03-19,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,720,94.74,720
+2026-03-19,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,598,93.44,598
+2026-03-19,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,838,94.16,838
+2026-03-19,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,758,93.58,758
+2026-03-20,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Acara Sekolah,420,375,89.29,375
+2026-03-20,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Acara Sekolah,380,334,87.89,334
+2026-03-20,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Acara Sekolah,760,637,83.82,637
+2026-03-20,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Acara Sekolah,640,550,85.94,550
+2026-03-20,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Acara Sekolah,890,740,83.15,740
+2026-03-20,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Acara Sekolah,810,681,84.07,681
+2026-03-23,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Musim Ujian,420,414,98.57,414
+2026-03-23,Senin,SCH-02,SDN 2 Bancarkembar,SD,Musim Ujian,380,371,97.63,371
+2026-03-23,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Musim Ujian,760,722,95.0,722
+2026-03-23,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Musim Ujian,640,605,94.53,605
+2026-03-23,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Musim Ujian,890,844,94.83,844
+2026-03-23,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Musim Ujian,810,754,93.09,754
+2026-03-24,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Musim Ujian,420,405,96.43,405
+2026-03-24,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Musim Ujian,380,371,97.63,371
+2026-03-24,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Musim Ujian,760,746,98.16,746
+2026-03-24,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Musim Ujian,640,623,97.34,623
+2026-03-24,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Musim Ujian,890,820,92.13,820
+2026-03-24,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Musim Ujian,810,775,95.68,775
+2026-03-25,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Musim Ujian,420,408,97.14,408
+2026-03-25,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Musim Ujian,380,371,97.63,371
+2026-03-25,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Musim Ujian,760,749,98.55,749
+2026-03-25,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Musim Ujian,640,598,93.44,598
+2026-03-25,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Musim Ujian,890,839,94.27,839
+2026-03-25,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Musim Ujian,810,777,95.93,777
+2026-03-26,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Musim Ujian,420,396,94.29,396
+2026-03-26,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Musim Ujian,380,374,98.42,374
+2026-03-26,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Musim Ujian,760,731,96.18,731
+2026-03-26,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Musim Ujian,640,620,96.88,620
+2026-03-26,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Musim Ujian,890,834,93.71,834
+2026-03-26,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Musim Ujian,810,775,95.68,775
+2026-03-27,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Musim Ujian,420,400,95.24,400
+2026-03-27,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Musim Ujian,380,358,94.21,358
+2026-03-27,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Musim Ujian,760,709,93.29,709
+2026-03-27,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Musim Ujian,640,598,93.44,598
+2026-03-27,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Musim Ujian,890,806,90.56,806
+2026-03-27,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Musim Ujian,810,742,91.6,742
+2026-03-30,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,397,94.52,397
+2026-03-30,Senin,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,362,95.26,362
+2026-03-30,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,725,95.39,725
+2026-03-30,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,592,92.5,592
+2026-03-30,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,824,92.58,824
+2026-03-30,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,768,94.81,768
+2026-03-31,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,396,94.29,396
+2026-03-31,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,358,94.21,358
+2026-03-31,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,720,94.74,720
+2026-03-31,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,612,95.62,612
+2026-03-31,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,831,93.37,831
+2026-03-31,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,771,95.19,771
+2026-04-01,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,404,96.19,404
+2026-04-01,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,366,96.32,366
+2026-04-01,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,723,95.13,723
+2026-04-01,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,624,97.5,624
+2026-04-01,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,826,92.81,826
+2026-04-01,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,731,90.25,731
+2026-04-02,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,406,96.67,406
+2026-04-02,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,357,93.95,357
+2026-04-02,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,713,93.82,713
+2026-04-02,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,611,95.47,611
+2026-04-02,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,803,90.22,803
+2026-04-02,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,735,90.74,735
+2026-04-03,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,376,89.52,376
+2026-04-03,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,345,90.79,345
+2026-04-03,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,696,91.58,696
+2026-04-03,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,587,91.72,587
+2026-04-03,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,803,90.22,803
+2026-04-03,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,711,87.78,711
+2026-04-06,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,385,91.67,385
+2026-04-06,Senin,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,361,95.0,361
+2026-04-06,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,709,93.29,709
+2026-04-06,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,606,94.69,606
+2026-04-06,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,835,93.82,835
+2026-04-06,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,753,92.96,753
+2026-04-07,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,405,96.43,405
+2026-04-07,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,363,95.53,363
+2026-04-07,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,724,95.26,724
+2026-04-07,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,598,93.44,598
+2026-04-07,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,828,93.03,828
+2026-04-07,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,758,93.58,758
+2026-04-08,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,404,96.19,404
+2026-04-08,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,359,94.47,359
+2026-04-08,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,722,95.0,722
+2026-04-08,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,601,93.91,601
+2026-04-08,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,827,92.92,827
+2026-04-08,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,764,94.32,764
+2026-04-09,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,385,91.67,385
+2026-04-09,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,352,92.63,352
+2026-04-09,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,696,91.58,696
+2026-04-09,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,579,90.47,579
+2026-04-09,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,815,91.57,815
+2026-04-09,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,758,93.58,758
+2026-04-10,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,384,91.43,384
+2026-04-10,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,350,92.11,350
+2026-04-10,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,703,92.5,703
+2026-04-10,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,594,92.81,594
+2026-04-10,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,798,89.66,798
+2026-04-10,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,743,91.73,743
+2026-04-13,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,399,95.0,399
+2026-04-13,Senin,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,356,93.68,356
+2026-04-13,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,708,93.16,708
+2026-04-13,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,588,91.88,588
+2026-04-13,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,815,91.57,815
+2026-04-13,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,748,92.35,748
+2026-04-14,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,405,96.43,405
+2026-04-14,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,371,97.63,371
+2026-04-14,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,703,92.5,703
+2026-04-14,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,608,95.0,608
+2026-04-14,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,817,91.8,817
+2026-04-14,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,761,93.95,761
+2026-04-15,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,399,95.0,399
+2026-04-15,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,352,92.63,352
+2026-04-15,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,727,95.66,727
+2026-04-15,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,598,93.44,598
+2026-04-15,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,822,92.36,822
+2026-04-15,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,742,91.6,742
+2026-04-16,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Pra-Libur / Hari Kejepit,420,355,84.52,355
+2026-04-16,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Pra-Libur / Hari Kejepit,380,327,86.05,327
+2026-04-16,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Pra-Libur / Hari Kejepit,760,642,84.47,642
+2026-04-16,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Pra-Libur / Hari Kejepit,640,545,85.16,545
+2026-04-16,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Pra-Libur / Hari Kejepit,890,748,84.04,748
+2026-04-16,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Pra-Libur / Hari Kejepit,810,691,85.31,691
+2026-04-17,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,384,91.43,384
+2026-04-17,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,341,89.74,341
+2026-04-17,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,703,92.5,703
+2026-04-17,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,579,90.47,579
+2026-04-17,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,813,91.35,813
+2026-04-17,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,732,90.37,732
+2026-04-20,Senin,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,397,94.52,397
+2026-04-20,Senin,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,362,95.26,362
+2026-04-20,Senin,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,735,96.71,735
+2026-04-20,Senin,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,620,96.88,620
+2026-04-20,Senin,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,827,92.92,827
+2026-04-20,Senin,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,753,92.96,753
+2026-04-21,Selasa,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,407,96.9,407
+2026-04-21,Selasa,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,358,94.21,358
+2026-04-21,Selasa,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,722,95.0,722
+2026-04-21,Selasa,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,605,94.53,605
+2026-04-21,Selasa,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,834,93.71,834
+2026-04-21,Selasa,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,746,92.1,746
+2026-04-22,Rabu,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,390,92.86,390
+2026-04-22,Rabu,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,350,92.11,350
+2026-04-22,Rabu,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,705,92.76,705
+2026-04-22,Rabu,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,599,93.59,599
+2026-04-22,Rabu,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,825,92.7,825
+2026-04-22,Rabu,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,776,95.8,776
+2026-04-23,Kamis,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,403,95.95,403
+2026-04-23,Kamis,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,354,93.16,354
+2026-04-23,Kamis,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,716,94.21,716
+2026-04-23,Kamis,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,596,93.12,596
+2026-04-23,Kamis,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,820,92.13,820
+2026-04-23,Kamis,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,751,92.72,751
+2026-04-24,Jumat,SCH-01,SDN 1 Purwokerto Wetan,SD,Hari Belajar Efektif,420,389,92.62,389
+2026-04-24,Jumat,SCH-02,SDN 2 Bancarkembar,SD,Hari Belajar Efektif,380,347,91.32,347
+2026-04-24,Jumat,SCH-03,SMPN 1 Purwokerto,SMP,Hari Belajar Efektif,760,703,92.5,703
+2026-04-24,Jumat,SCH-04,SMPN 3 Purwokerto,SMP,Hari Belajar Efektif,640,572,89.38,572
+2026-04-24,Jumat,SCH-05,SMAN 2 Purwokerto,SMA,Hari Belajar Efektif,890,799,89.78,799
+2026-04-24,Jumat,SCH-06,SMKN 1 Purwokerto,SMK,Hari Belajar Efektif,810,757,93.46,757

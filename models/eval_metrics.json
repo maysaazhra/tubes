@@ -1,0 +1,1135 @@
+{
+  "best_model": "Gradient Boosting",
+  "train_rows": 360,
+  "test_rows": 120,
+  "metrics_comparison": [
+    {
+      "model": "Baseline (Siswa Terdaftar)",
+      "mape_pct": 7.74,
+      "mae": 47.26,
+      "rmse": 53.18
+    },
+    {
+      "model": "Linear Regression",
+      "mape_pct": 1.36,
+      "mae": 7.72,
+      "rmse": 9.77
+    },
+    {
+      "model": "Random Forest",
+      "mape_pct": 1.48,
+      "mae": 8.77,
+      "rmse": 12.07
+    },
+    {
+      "model": "Gradient Boosting",
+      "mape_pct": 1.33,
+      "mae": 7.97,
+      "rmse": 10.13
+    }
+  ],
+  "feature_importance": [
+    {
+      "fitur": "Jumlah Siswa Terdaftar",
+      "kode": "jumlah_siswa_terdaftar",
+      "importance_pct": 71.95
+    },
+    {
+      "fitur": "Jenjang Sekolah",
+      "kode": "jenjang",
+      "importance_pct": 26.9
+    },
+    {
+      "fitur": "Status Kalender Sekolah",
+      "kode": "status_kalender",
+      "importance_pct": 0.68
+    },
+    {
+      "fitur": "Hari dalam Minggu",
+      "kode": "hari",
+      "importance_pct": 0.48
+    }
+  ],
+  "test_predictions": [
+    {
+      "tanggal": "2026-03-30",
+      "hari": "Senin",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 397,
+      "prediksi_ml": 400
+    },
+    {
+      "tanggal": "2026-03-30",
+      "hari": "Senin",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 362,
+      "prediksi_ml": 359
+    },
+    {
+      "tanggal": "2026-03-30",
+      "hari": "Senin",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 725,
+      "prediksi_ml": 714
+    },
+    {
+      "tanggal": "2026-03-30",
+      "hari": "Senin",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 592,
+      "prediksi_ml": 602
+    },
+    {
+      "tanggal": "2026-03-30",
+      "hari": "Senin",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 824,
+      "prediksi_ml": 830
+    },
+    {
+      "tanggal": "2026-03-30",
+      "hari": "Senin",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 768,
+      "prediksi_ml": 752
+    },
+    {
+      "tanggal": "2026-03-31",
+      "hari": "Selasa",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 396,
+      "prediksi_ml": 400
+    },
+    {
+      "tanggal": "2026-03-31",
+      "hari": "Selasa",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 358,
+      "prediksi_ml": 361
+    },
+    {
+      "tanggal": "2026-03-31",
+      "hari": "Selasa",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 720,
+      "prediksi_ml": 720
+    },
+    {
+      "tanggal": "2026-03-31",
+      "hari": "Selasa",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 612,
+      "prediksi_ml": 604
+    },
+    {
+      "tanggal": "2026-03-31",
+      "hari": "Selasa",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 831,
+      "prediksi_ml": 832
+    },
+    {
+      "tanggal": "2026-03-31",
+      "hari": "Selasa",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 771,
+      "prediksi_ml": 755
+    },
+    {
+      "tanggal": "2026-04-01",
+      "hari": "Rabu",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 404,
+      "prediksi_ml": 401
+    },
+    {
+      "tanggal": "2026-04-01",
+      "hari": "Rabu",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 366,
+      "prediksi_ml": 362
+    },
+    {
+      "tanggal": "2026-04-01",
+      "hari": "Rabu",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 723,
+      "prediksi_ml": 715
+    },
+    {
+      "tanggal": "2026-04-01",
+      "hari": "Rabu",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 624,
+      "prediksi_ml": 602
+    },
+    {
+      "tanggal": "2026-04-01",
+      "hari": "Rabu",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 826,
+      "prediksi_ml": 834
+    },
+    {
+      "tanggal": "2026-04-01",
+      "hari": "Rabu",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 731,
+      "prediksi_ml": 753
+    },
+    {
+      "tanggal": "2026-04-02",
+      "hari": "Kamis",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 406,
+      "prediksi_ml": 399
+    },
+    {
+      "tanggal": "2026-04-02",
+      "hari": "Kamis",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 357,
+      "prediksi_ml": 359
+    },
+    {
+      "tanggal": "2026-04-02",
+      "hari": "Kamis",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 713,
+      "prediksi_ml": 711
+    },
+    {
+      "tanggal": "2026-04-02",
+      "hari": "Kamis",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 611,
+      "prediksi_ml": 601
+    },
+    {
+      "tanggal": "2026-04-02",
+      "hari": "Kamis",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 803,
+      "prediksi_ml": 823
+    },
+    {
+      "tanggal": "2026-04-02",
+      "hari": "Kamis",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 735,
+      "prediksi_ml": 748
+    },
+    {
+      "tanggal": "2026-04-03",
+      "hari": "Jumat",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 376,
+      "prediksi_ml": 383
+    },
+    {
+      "tanggal": "2026-04-03",
+      "hari": "Jumat",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 345,
+      "prediksi_ml": 348
+    },
+    {
+      "tanggal": "2026-04-03",
+      "hari": "Jumat",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 696,
+      "prediksi_ml": 688
+    },
+    {
+      "tanggal": "2026-04-03",
+      "hari": "Jumat",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 587,
+      "prediksi_ml": 581
+    },
+    {
+      "tanggal": "2026-04-03",
+      "hari": "Jumat",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 803,
+      "prediksi_ml": 795
+    },
+    {
+      "tanggal": "2026-04-03",
+      "hari": "Jumat",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 711,
+      "prediksi_ml": 728
+    },
+    {
+      "tanggal": "2026-04-06",
+      "hari": "Senin",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 385,
+      "prediksi_ml": 400
+    },
+    {
+      "tanggal": "2026-04-06",
+      "hari": "Senin",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 361,
+      "prediksi_ml": 359
+    },
+    {
+      "tanggal": "2026-04-06",
+      "hari": "Senin",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 709,
+      "prediksi_ml": 714
+    },
+    {
+      "tanggal": "2026-04-06",
+      "hari": "Senin",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 606,
+      "prediksi_ml": 602
+    },
+    {
+      "tanggal": "2026-04-06",
+      "hari": "Senin",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 835,
+      "prediksi_ml": 830
+    },
+    {
+      "tanggal": "2026-04-06",
+      "hari": "Senin",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 753,
+      "prediksi_ml": 752
+    },
+    {
+      "tanggal": "2026-04-07",
+      "hari": "Selasa",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 405,
+      "prediksi_ml": 400
+    },
+    {
+      "tanggal": "2026-04-07",
+      "hari": "Selasa",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 363,
+      "prediksi_ml": 361
+    },
+    {
+      "tanggal": "2026-04-07",
+      "hari": "Selasa",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 724,
+      "prediksi_ml": 720
+    },
+    {
+      "tanggal": "2026-04-07",
+      "hari": "Selasa",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 598,
+      "prediksi_ml": 604
+    },
+    {
+      "tanggal": "2026-04-07",
+      "hari": "Selasa",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 828,
+      "prediksi_ml": 832
+    },
+    {
+      "tanggal": "2026-04-07",
+      "hari": "Selasa",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 758,
+      "prediksi_ml": 755
+    },
+    {
+      "tanggal": "2026-04-08",
+      "hari": "Rabu",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 404,
+      "prediksi_ml": 401
+    },
+    {
+      "tanggal": "2026-04-08",
+      "hari": "Rabu",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 359,
+      "prediksi_ml": 362
+    },
+    {
+      "tanggal": "2026-04-08",
+      "hari": "Rabu",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 722,
+      "prediksi_ml": 715
+    },
+    {
+      "tanggal": "2026-04-08",
+      "hari": "Rabu",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 601,
+      "prediksi_ml": 602
+    },
+    {
+      "tanggal": "2026-04-08",
+      "hari": "Rabu",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 827,
+      "prediksi_ml": 834
+    },
+    {
+      "tanggal": "2026-04-08",
+      "hari": "Rabu",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 764,
+      "prediksi_ml": 753
+    },
+    {
+      "tanggal": "2026-04-09",
+      "hari": "Kamis",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 385,
+      "prediksi_ml": 399
+    },
+    {
+      "tanggal": "2026-04-09",
+      "hari": "Kamis",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 352,
+      "prediksi_ml": 359
+    },
+    {
+      "tanggal": "2026-04-09",
+      "hari": "Kamis",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 696,
+      "prediksi_ml": 711
+    },
+    {
+      "tanggal": "2026-04-09",
+      "hari": "Kamis",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 579,
+      "prediksi_ml": 601
+    },
+    {
+      "tanggal": "2026-04-09",
+      "hari": "Kamis",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 815,
+      "prediksi_ml": 823
+    },
+    {
+      "tanggal": "2026-04-09",
+      "hari": "Kamis",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 758,
+      "prediksi_ml": 748
+    },
+    {
+      "tanggal": "2026-04-10",
+      "hari": "Jumat",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 384,
+      "prediksi_ml": 383
+    },
+    {
+      "tanggal": "2026-04-10",
+      "hari": "Jumat",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 350,
+      "prediksi_ml": 348
+    },
+    {
+      "tanggal": "2026-04-10",
+      "hari": "Jumat",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 703,
+      "prediksi_ml": 688
+    },
+    {
+      "tanggal": "2026-04-10",
+      "hari": "Jumat",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 594,
+      "prediksi_ml": 581
+    },
+    {
+      "tanggal": "2026-04-10",
+      "hari": "Jumat",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 798,
+      "prediksi_ml": 795
+    },
+    {
+      "tanggal": "2026-04-10",
+      "hari": "Jumat",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 743,
+      "prediksi_ml": 728
+    },
+    {
+      "tanggal": "2026-04-13",
+      "hari": "Senin",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 399,
+      "prediksi_ml": 400
+    },
+    {
+      "tanggal": "2026-04-13",
+      "hari": "Senin",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 356,
+      "prediksi_ml": 359
+    },
+    {
+      "tanggal": "2026-04-13",
+      "hari": "Senin",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 708,
+      "prediksi_ml": 714
+    },
+    {
+      "tanggal": "2026-04-13",
+      "hari": "Senin",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 588,
+      "prediksi_ml": 602
+    },
+    {
+      "tanggal": "2026-04-13",
+      "hari": "Senin",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 815,
+      "prediksi_ml": 830
+    },
+    {
+      "tanggal": "2026-04-13",
+      "hari": "Senin",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 748,
+      "prediksi_ml": 752
+    },
+    {
+      "tanggal": "2026-04-14",
+      "hari": "Selasa",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 405,
+      "prediksi_ml": 400
+    },
+    {
+      "tanggal": "2026-04-14",
+      "hari": "Selasa",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 371,
+      "prediksi_ml": 361
+    },
+    {
+      "tanggal": "2026-04-14",
+      "hari": "Selasa",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 703,
+      "prediksi_ml": 720
+    },
+    {
+      "tanggal": "2026-04-14",
+      "hari": "Selasa",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 608,
+      "prediksi_ml": 604
+    },
+    {
+      "tanggal": "2026-04-14",
+      "hari": "Selasa",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 817,
+      "prediksi_ml": 832
+    },
+    {
+      "tanggal": "2026-04-14",
+      "hari": "Selasa",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 761,
+      "prediksi_ml": 755
+    },
+    {
+      "tanggal": "2026-04-15",
+      "hari": "Rabu",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 399,
+      "prediksi_ml": 401
+    },
+    {
+      "tanggal": "2026-04-15",
+      "hari": "Rabu",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 352,
+      "prediksi_ml": 362
+    },
+    {
+      "tanggal": "2026-04-15",
+      "hari": "Rabu",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 727,
+      "prediksi_ml": 715
+    },
+    {
+      "tanggal": "2026-04-15",
+      "hari": "Rabu",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 598,
+      "prediksi_ml": 602
+    },
+    {
+      "tanggal": "2026-04-15",
+      "hari": "Rabu",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 822,
+      "prediksi_ml": 834
+    },
+    {
+      "tanggal": "2026-04-15",
+      "hari": "Rabu",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 742,
+      "prediksi_ml": 753
+    },
+    {
+      "tanggal": "2026-04-16",
+      "hari": "Kamis",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Pra-Libur / Hari Kejepit",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 355,
+      "prediksi_ml": 365
+    },
+    {
+      "tanggal": "2026-04-16",
+      "hari": "Kamis",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Pra-Libur / Hari Kejepit",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 327,
+      "prediksi_ml": 326
+    },
+    {
+      "tanggal": "2026-04-16",
+      "hari": "Kamis",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Pra-Libur / Hari Kejepit",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 642,
+      "prediksi_ml": 664
+    },
+    {
+      "tanggal": "2026-04-16",
+      "hari": "Kamis",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Pra-Libur / Hari Kejepit",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 545,
+      "prediksi_ml": 544
+    },
+    {
+      "tanggal": "2026-04-16",
+      "hari": "Kamis",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Pra-Libur / Hari Kejepit",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 748,
+      "prediksi_ml": 770
+    },
+    {
+      "tanggal": "2026-04-16",
+      "hari": "Kamis",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Pra-Libur / Hari Kejepit",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 691,
+      "prediksi_ml": 683
+    },
+    {
+      "tanggal": "2026-04-17",
+      "hari": "Jumat",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 384,
+      "prediksi_ml": 383
+    },
+    {
+      "tanggal": "2026-04-17",
+      "hari": "Jumat",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 341,
+      "prediksi_ml": 348
+    },
+    {
+      "tanggal": "2026-04-17",
+      "hari": "Jumat",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 703,
+      "prediksi_ml": 688
+    },
+    {
+      "tanggal": "2026-04-17",
+      "hari": "Jumat",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 579,
+      "prediksi_ml": 581
+    },
+    {
+      "tanggal": "2026-04-17",
+      "hari": "Jumat",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 813,
+      "prediksi_ml": 795
+    },
+    {
+      "tanggal": "2026-04-17",
+      "hari": "Jumat",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 732,
+      "prediksi_ml": 728
+    },
+    {
+      "tanggal": "2026-04-20",
+      "hari": "Senin",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 397,
+      "prediksi_ml": 400
+    },
+    {
+      "tanggal": "2026-04-20",
+      "hari": "Senin",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 362,
+      "prediksi_ml": 359
+    },
+    {
+      "tanggal": "2026-04-20",
+      "hari": "Senin",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 735,
+      "prediksi_ml": 714
+    },
+    {
+      "tanggal": "2026-04-20",
+      "hari": "Senin",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 620,
+      "prediksi_ml": 602
+    },
+    {
+      "tanggal": "2026-04-20",
+      "hari": "Senin",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 827,
+      "prediksi_ml": 830
+    },
+    {
+      "tanggal": "2026-04-20",
+      "hari": "Senin",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 753,
+      "prediksi_ml": 752
+    },
+    {
+      "tanggal": "2026-04-21",
+      "hari": "Selasa",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 407,
+      "prediksi_ml": 400
+    },
+    {
+      "tanggal": "2026-04-21",
+      "hari": "Selasa",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 358,
+      "prediksi_ml": 361
+    },
+    {
+      "tanggal": "2026-04-21",
+      "hari": "Selasa",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 722,
+      "prediksi_ml": 720
+    },
+    {
+      "tanggal": "2026-04-21",
+      "hari": "Selasa",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 605,
+      "prediksi_ml": 604
+    },
+    {
+      "tanggal": "2026-04-21",
+      "hari": "Selasa",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 834,
+      "prediksi_ml": 832
+    },
+    {
+      "tanggal": "2026-04-21",
+      "hari": "Selasa",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 746,
+      "prediksi_ml": 755
+    },
+    {
+      "tanggal": "2026-04-22",
+      "hari": "Rabu",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 390,
+      "prediksi_ml": 401
+    },
+    {
+      "tanggal": "2026-04-22",
+      "hari": "Rabu",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 350,
+      "prediksi_ml": 362
+    },
+    {
+      "tanggal": "2026-04-22",
+      "hari": "Rabu",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 705,
+      "prediksi_ml": 715
+    },
+    {
+      "tanggal": "2026-04-22",
+      "hari": "Rabu",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 599,
+      "prediksi_ml": 602
+    },
+    {
+      "tanggal": "2026-04-22",
+      "hari": "Rabu",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 825,
+      "prediksi_ml": 834
+    },
+    {
+      "tanggal": "2026-04-22",
+      "hari": "Rabu",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 776,
+      "prediksi_ml": 753
+    },
+    {
+      "tanggal": "2026-04-23",
+      "hari": "Kamis",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 403,
+      "prediksi_ml": 399
+    },
+    {
+      "tanggal": "2026-04-23",
+      "hari": "Kamis",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 354,
+      "prediksi_ml": 359
+    },
+    {
+      "tanggal": "2026-04-23",
+      "hari": "Kamis",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 716,
+      "prediksi_ml": 711
+    },
+    {
+      "tanggal": "2026-04-23",
+      "hari": "Kamis",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 596,
+      "prediksi_ml": 601
+    },
+    {
+      "tanggal": "2026-04-23",
+      "hari": "Kamis",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 820,
+      "prediksi_ml": 823
+    },
+    {
+      "tanggal": "2026-04-23",
+      "hari": "Kamis",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 751,
+      "prediksi_ml": 748
+    },
+    {
+      "tanggal": "2026-04-24",
+      "hari": "Jumat",
+      "nama_sekolah": "SDN 1 Purwokerto Wetan",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 420,
+      "aktual": 389,
+      "prediksi_ml": 383
+    },
+    {
+      "tanggal": "2026-04-24",
+      "hari": "Jumat",
+      "nama_sekolah": "SDN 2 Bancarkembar",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 380,
+      "aktual": 347,
+      "prediksi_ml": 348
+    },
+    {
+      "tanggal": "2026-04-24",
+      "hari": "Jumat",
+      "nama_sekolah": "SMPN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 760,
+      "aktual": 703,
+      "prediksi_ml": 688
+    },
+    {
+      "tanggal": "2026-04-24",
+      "hari": "Jumat",
+      "nama_sekolah": "SMPN 3 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 640,
+      "aktual": 572,
+      "prediksi_ml": 581
+    },
+    {
+      "tanggal": "2026-04-24",
+      "hari": "Jumat",
+      "nama_sekolah": "SMAN 2 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 890,
+      "aktual": 799,
+      "prediksi_ml": 795
+    },
+    {
+      "tanggal": "2026-04-24",
+      "hari": "Jumat",
+      "nama_sekolah": "SMKN 1 Purwokerto",
+      "status_kalender": "Hari Belajar Efektif",
+      "jumlah_siswa_terdaftar": 810,
+      "aktual": 757,
+      "prediksi_ml": 728
+    }
+  ]
+}
